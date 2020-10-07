@@ -1,4 +1,10 @@
 Sprint NUM - 10/7
+Attended by
+-Pradeep
+-Ali
+-Alex
+-Colin
+
 - FR1, FR5 to be done by Pradeep
 - FR6 to be done by Alex
 - FR4 to be done by Colin
