@@ -1,15 +1,18 @@
 Sprint NUM - 10/7
-Attended by
--Pradeep
--Ali
--Alex
--Colin
 
+Attended by
+- Pradeep
+- Ali
+- Alex
+- Colin
+
+Sprint Assignments
 - FR1, FR5 to be done by Pradeep
 - FR6 to be done by Alex
 - FR4 to be done by Colin
 - FR2 to be done by Ali
 
-Ali to upload html and css onto git
-Pradeep to set up django and upload onto git.
-Plan to meet Thursday 10/8 to review django and git.
+Notes
+- Ali to upload html and css onto git
+- Pradeep to set up django and upload onto git.
+- Plan to meet Thursday 10/8 to review django and git.
