@@ -1,4 +1,4 @@
-Sprint NUM - 10/7
+Sprint Meeting NUM 1 - 10/7
 
 Attended by
 - Pradeep
@@ -17,7 +17,7 @@ Notes
 - Pradeep to set up django and upload onto git.
 - Plan to meet Thursday 10/8 to review django and git.
 
-Sprint NUM - 10/8
+Sprint Meeting NUM 2 - 10/8
 
 Attended by
 - Pradeep
@@ -30,17 +30,18 @@ Notes
 - Went through codebase and reviewed how django templating is set up
 - Recorded session and shared with all group members
 
-Sprint NUM - 10/11
+Sprint Meeting NUM 3 - 10/11
 
 Attended By
-- Alex: Password Reset
-- Ali: Update Profile
-- Pradeep: Sign Up/Log In
-- Colin: Add Pets to Database
+- Alex
+- Ali
+- Pradeep
+- Colin
 
 Notes:
 - Ran into issues with git losing files, issues have been resolved and fixed
 - Went through sprint goals
-- Updated Template files
-- Went through installation.md file and all group members can set up a server for testing
-- Finished Assignment 3 group
+- Updated HTML/CSS Template files
+- Went through installation.md file so all group members can set up a server for testing
+- Finished Assignment 3 Part 1
+- Talked about Assignment 3 Part 2 and Part 3 format, requirements for these parts
