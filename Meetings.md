@@ -16,3 +16,12 @@ Notes
 - Ali to upload html and css onto git
 - Pradeep to set up django and upload onto git.
 - Plan to meet Thursday 10/8 to review django and git.
+
+
+Sprint NUM - 10/11
+
+Attended By
+- Alex 
+- Ali
+- Pradeep
+- Colin
