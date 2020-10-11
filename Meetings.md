@@ -21,7 +21,7 @@ Notes
 Sprint NUM - 10/11
 
 Attended By
-- Alex 
-- Ali
-- Pradeep
-- Colin
+- Alex: Password Reset
+- Ali: Update Profile
+- Pradeep: Sign Up/Log In
+- Colin: Add Pets to Database
