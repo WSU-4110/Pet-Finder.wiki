@@ -25,3 +25,10 @@ Attended By
 - Ali: Update Profile
 - Pradeep: Sign Up/Log In
 - Colin: Add Pets to Database
+
+Notes:
+- Ran into issues with git losing files, issues have been resolved and fixed
+- Went through sprint goals
+- Updated Template files
+- Went through installation.md file and all group members can set up a server for testing
+- Finished Assignment 3 group
