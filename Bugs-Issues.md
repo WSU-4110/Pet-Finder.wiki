@@ -10,3 +10,6 @@ The issue stems from using GitHub Desktop, Pradeep tried to assist me in uploadi
 correctly however the program did not function as intended, I am using Windows. Since I had a
 backup of the GitHub repository we were able to restore our page back to how it was.
 Will use Git Bash from now on to add files to GitHub.|
+
+### 10/8-    VCS Error    -Pradeep Bhat **Unresolved** 
+|Investigating how to make the backend work, incorporating with all the HTML|
