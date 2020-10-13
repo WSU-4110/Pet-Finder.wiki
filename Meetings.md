@@ -45,3 +45,15 @@ Notes:
 - Went through installation.md file so all group members can set up a server for testing
 - Finished Assignment 3 Part 1
 - Talked about Assignment 3 Part 2 and Part 3 format, requirements for these parts
+
+Sprint Meeting NUM 4 - 10/13
+
+Attended By
+- Alex
+- Ali
+- Colin
+
+Notes:
+- Talked about what our format should be for Presentation 2 (who will share screen, what to show during presentation)
+- Updated Readme.md
+- Added Bug Issues page so issues are not repeated across team members
