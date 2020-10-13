@@ -1,3 +1,63 @@
+Git Hub setup - 09/15
+
+Attended by
+- Pradeep
+- Ali
+- Collin 
+- Alex
+
+
+Set Up
+- Completed by Collin with other in meeting giving input
+
+
+Presentation 1 meeting - 09/17
+
+Attended by
+- Pradeep
+- Ali
+- Collin 
+- Alex
+
+
+Discussion
+- Discussed our the format and created our PowerPoint
+- Practiced the PowerPoint as a group
+
+
+
+SRS Meeting - 09/26
+
+Attended by
+- Pradeep
+- Ali
+- Collin 
+- Alex
+
+
+SRS Assignment
+- Discussed our functional and no functional requirements
+- Split up the requirements and had everyone complete the SRS form
+- Reviewed the form together
+
+Notes
+- Collin turned in the assignment for everyone
+
+Assignment 3 Meeting - 10/5
+
+Attended by
+- Pradeep
+- Ali
+- Collin (Late)
+
+
+Assignment 3
+- Completed Part1 of the assignment
+- Discussed part 2 and 3
+
+Notes
+- Stories assigned to everybody
+
 Sprint Meeting NUM 1 - 10/7
 
 Attended by
