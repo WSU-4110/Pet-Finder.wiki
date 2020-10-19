@@ -133,3 +133,13 @@ Notes:
 	redirect user to profile page
 - Renamed updProfile.html to updateProfile.html
 - Pushed Changes to GitHub
+
+Sprint Meeting NUM 6 - 10/19
+
+Attended By
+
+- Pradeep
+- Ali
+
+Notes:
+- Assigned Sprint 2 features
