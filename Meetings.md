@@ -137,9 +137,15 @@ Notes:
 Sprint Meeting NUM 6 - 10/19
 
 Attended By
-
 - Pradeep
 - Ali
 
 Notes:
 - Assigned Sprint 2 features
+
+Scrum Meeting #2
+Sprint #2 Requirement assignments
+- Alex will be working on FR. 10 Showing the details of pets
+- Ali will be working on FR. 14 Specify which pet personality would work for the user
+- Collin will be working on FR. 11 and 3 Filling out the questionnaire (logged in and logged out)
+- Pradeep will be working on FR. 8 Show list of pets
