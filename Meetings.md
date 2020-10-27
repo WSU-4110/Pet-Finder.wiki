@@ -149,3 +149,19 @@ Sprint #2 Requirement assignments
 - Ali will be working on FR. 14 Specify which pet personality would work for the user
 - Collin will be working on FR. 11 and 3 Filling out the questionnaire (logged in and logged out)
 - Pradeep will be working on FR. 8 Show list of pets
+
+Assginment 4 Meeting - 10/26 Minutes 105
+
+Attended By
+Collin
+Pradeep
+Ali
+Collin
+Notes:
+
+-Worked on and completed assignment 4
+-Worked on Q1 together
+- Q2 completed by Pradeep
+- Q3 completed by Ali
+- Q4 Completed by Alex
+- Q5 Completed by Collin
