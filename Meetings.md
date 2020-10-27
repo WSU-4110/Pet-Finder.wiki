@@ -150,13 +150,16 @@ Sprint #2 Requirement assignments
 - Collin will be working on FR. 11 and 3 Filling out the questionnaire (logged in and logged out)
 - Pradeep will be working on FR. 8 Show list of pets
 
-Assginment 4 Meeting - 10/26 Minutes 105
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Assignment 4 Meeting - 10/26 Minutes 105
 
 Attended By
 Collin
 Pradeep
 Ali
 Collin
+
 Notes:
 
 -Worked on and completed assignment 4
