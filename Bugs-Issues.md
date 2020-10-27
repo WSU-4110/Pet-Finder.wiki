@@ -1,4 +1,4 @@
-### 10/8-    Backend Implementation    -Pradeep Bhat **Unresolved** 
+### 10/8-    Backend Implementation    -Pradeep Bhat **Resolved** 
 |Investigating how to make the backend work, incorporating with all the HTML|
 
 ### 10/11-    Github Desktop Error   -Ali Alobaidi **Resolved**
