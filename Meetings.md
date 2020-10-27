@@ -10,6 +10,7 @@ Attended by
 Set Up
 - Completed by Collin with other in meeting giving input
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 Presentation 1 meeting - 09/17
 
@@ -24,7 +25,7 @@ Discussion
 - Discussed our the format and created our PowerPoint
 - Practiced the PowerPoint as a group
 
-
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 SRS Meeting - 09/26
 
@@ -34,6 +35,7 @@ Attended by
 - Collin 
 - Alex
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 SRS Assignment
 - Discussed our functional and no functional requirements
@@ -43,6 +45,8 @@ SRS Assignment
 Notes
 - Collin turned in the assignment for everyone
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
 Assignment 3 Meeting - 10/5
 
 Attended by
@@ -50,6 +54,7 @@ Attended by
 - Ali
 - Collin (Late)
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 Assignment 3
 - Completed Part1 of the assignment
@@ -57,6 +62,8 @@ Assignment 3
 
 Notes
 - Stories assigned to everybody
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 Sprint Meeting NUM 1 - 10/7
 
@@ -77,6 +84,8 @@ Notes
 - Pradeep to set up django and upload onto git.
 - Plan to meet Thursday 10/8 to review django and git.
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
 Sprint Meeting NUM 2 - 10/8
 
 Attended by
@@ -92,6 +101,8 @@ Notes
 
 Sprint Meeting NUM 3 - 10/11
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
 Attended By
 - Alex
 - Ali
@@ -106,6 +117,8 @@ Notes:
 - Finished Assignment 3 Part 1
 - Talked about Assignment 3 Part 2 and Part 3 format, requirements for these parts
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
 Sprint Meeting NUM 4 - 10/13
 
 Attended By
@@ -117,6 +130,8 @@ Notes:
 - Talked about what our format should be for Presentation 2 (who will share screen, what to show during presentation)
 - Updated Readme.md
 - Added Bug Issues page so issues are not repeated across team members
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 Sprint Meeting NUM 5 - 10/17
 
@@ -133,6 +148,8 @@ Notes:
 	redirect user to profile page
 - Renamed updProfile.html to updateProfile.html
 - Pushed Changes to GitHub
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 Sprint Meeting NUM 6 - 10/19
 
