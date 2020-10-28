@@ -160,6 +160,8 @@ Attended By
 Notes:
 - Assigned Sprint 2 features
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
 Scrum Meeting #2 - In-Class Exercise - 10-27
 Sprint #2 Requirement assignments
 - Alex will be working on FR. 10 Showing the details of pets
