@@ -9,7 +9,7 @@ correctly however the program did not function as intended, I am using Windows. 
 backup of the GitHub repository we were able to restore our page back to how it was.
 Will use Git Bash from now on to add files to GitHub.|
 
-### 10/12-    VCS Error    -Collin Veit **Unresolved** 
+### 10/12-    VCS Error    -Collin Veit **Resolved** 
 |I am using the Pycharm ide from jet brains because of the Django integration
 When using the built in VCS i must have done something wrong because now the 
 work i did is missing and i can not run the server. Gives me Errors saying libraries are missing|
