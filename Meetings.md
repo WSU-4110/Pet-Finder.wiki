@@ -187,3 +187,41 @@ Sprint #2 Requirement assignments
 - Ali will be working on FR. 14 Specify which pet personality would work for the user, documentation on progress in the FR14 has been made, not yet pushed to GitHub
 - Collin will be working on FR. 11 and 3 Filling out the questionnaire (logged in and logged out)
 - Pradeep will be working on FR. 8 Show list of pets
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Assignment meeting  11-09
+
+Attended By
+Collin
+Alex
+
+
+Worked on and discussed the assignment together
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Assignment meeting  11-10
+
+Attended By
+Collin
+Alex
+Pradeep
+Ali
+
+
+Went over the format of the presentation and practiced the presentation as well
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Scrum Meeting  - In-Class Exercise - 11-15
+
+Attended By
+Collin
+Alex
+Pradeep
+Ali
+
+Sprint #3 Requirement assignments
+- Alex will be working on FR. 15 Filter results based on questionnaire
+- Ali will be working on FR. 13 Describe living conditions in the questionnaire
+- Collin will be working on FR. 12 use zip code to find local results
+- Pradeep will be working on FR. 7 upload picture of a pet
