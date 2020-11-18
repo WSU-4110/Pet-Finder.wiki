@@ -224,4 +224,4 @@ Sprint #3 Requirement assignments
 - Collin will be working on FR. 12 use zip code to find local results work has not begun on the zip code yet I have to research how something like that is implemented.
 - Pradeep will be working on FR. 8 show list of pets.
 - Alex will work on FR. 15 filtering the results, which may be tricky. We already have a solid front end so this ticket will mainly be backend intensive. 
-- All of the non-functional requirements are built in to Django already so are therefor complete.
+- All of the non-functional requirements are built in to Django already so are therefore complete.
