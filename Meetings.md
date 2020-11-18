@@ -212,7 +212,7 @@ Went over the format of the presentation and practiced the presentation as well
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 
-Scrum Meeting  - In-Class Exercise - 11-15
+Scrum Meeting  - In-Class Exercise - 11-17
 
 Attended By
 Collin
@@ -223,5 +223,5 @@ Ali
 Sprint #3 Requirement assignments
 - Alex will be working on FR. 15 Filter results based on questionnaire
 - Ali will be working on FR. 13 Describe living conditions in the questionnaire & NFR. 5 Personal information is not fetched from users. Pushed code regarding FR. 13 but it is still a work in progress. Profile to Database interactions have been worked on but have not been pushed to GitHub yet.
-- Collin will be working on FR. 12 use zip code to find local results
+- Collin will be working on FR. 12 use zip code to find local results work has not begun on the zip code just yet.
 - Pradeep will be working on FR. 7 upload picture of a pet
