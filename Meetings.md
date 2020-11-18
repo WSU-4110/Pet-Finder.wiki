@@ -222,6 +222,6 @@ Ali
 
 Sprint #3 Requirement assignments
 - Alex will be working on FR. 15 Filter results based on questionnaire
-- Ali will be working on FR. 13 Describe living conditions in the questionnaire
+- Ali will be working on FR. 13 Describe living conditions in the questionnaire & NFR. 5 Personal information is not fetched from users. Pushed code regarding FR. 13 but it is still a work in progress. Profile to Database interactions have been worked on but have not been pushed to GitHub yet.
 - Collin will be working on FR. 12 use zip code to find local results
 - Pradeep will be working on FR. 7 upload picture of a pet
