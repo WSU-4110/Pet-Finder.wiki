@@ -212,7 +212,7 @@ Went over the format of the presentation and practiced the presentation as well
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 
-Scrum Meeting  - In-Class Exercise - 11-17
+Scrum Meeting - In-Class Exercise - 11-17
 
 Attended By
 Collin
@@ -225,3 +225,11 @@ Sprint #3 Requirement assignments
 - Pradeep will be working on FR. 8 show list of pets.
 - Alex will work on FR. 15 filtering the results, which may be tricky. We already have a solid front end so this ticket will mainly be backend intensive. 
 - All of the non-functional requirements are built in to Django already so are therefore complete.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Scrum Meeting - In-Class Exercise - 11-24
+Attended By
+Ali
+
+- Ali pushed code to GitHub on 11-22 to show progress on Questionnaire & Profile pages (FR2, FR13, FR14). For today's exercise, code was pushed on the remainder of worked needed for those pages, that being the frontend format (changing fonts & positions). The challenge came from the frontend, when text I tried putting a background on decided to stretch all the way to both ends of the Profile page. I made the decision to leave that small detail but only for the Username and About Me sections, that way the page looks normal.
