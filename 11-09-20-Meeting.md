@@ -4,4 +4,5 @@ Attended By
 - Collin
 - Alex
 
+Discussion
 - Worked on and discussed the assignment together
