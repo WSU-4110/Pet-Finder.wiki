@@ -1,4 +1,4 @@
-Sprint Meeting NUM 5 - 10/17
+Sprint Meeting 5 - 10/17
 
 Attended By
 - Pradeep
