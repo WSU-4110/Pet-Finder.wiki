@@ -1,4 +1,4 @@
-Sprint Meeting NUM 3 - 10/11
+Sprint 2 Meeting - 10/11
 
 Attended By
 - Alex
