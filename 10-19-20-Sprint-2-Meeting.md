@@ -1,4 +1,4 @@
-Sprint Meeting NUM 6 - 10/19
+Sprint 2 Meeting - 10/19
 
 Attended By
 - Pradeep
