@@ -1,4 +1,4 @@
-10-20-30 
+10-10-30 
 Sprint 1 Retrospective
 
 Attended by
