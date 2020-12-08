@@ -10,3 +10,5 @@ Notes
 * Collin researched and built a backend and connected to the database with his functions
 * Group availability was hard to balance.
 * Alex to connect to database.
+* Ali created readme for running FRs worked on using webhost
+* Ali generated SQL file and uploaded it as it's part of the readme
