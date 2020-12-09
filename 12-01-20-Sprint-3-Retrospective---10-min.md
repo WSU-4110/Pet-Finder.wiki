@@ -3,6 +3,8 @@
 Attended by
 Collin
 Alex
+Pradeep
+Ali
 
 Notes
 
@@ -12,3 +14,4 @@ Notes
 * Alex to connect to database.
 * Ali created readme for running FRs worked on using webhost
 * Ali generated SQL file and uploaded it as it's part of the readme
+* Pradeep to finish cleanup of codebase
