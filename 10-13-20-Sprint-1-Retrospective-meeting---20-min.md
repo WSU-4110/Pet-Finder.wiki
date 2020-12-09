@@ -13,3 +13,4 @@ Notes
 * Alex needs to investigate how the password reset will function.
 * Alex needs to create a view for the reset form.
 * Pradeep needs to fix login and account signup
+* Ali worked on an early version of the frontend, using a template from online and mockup ui from presentation 1
