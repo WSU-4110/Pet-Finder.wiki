@@ -12,3 +12,4 @@ Notes
 * Alex has to configure the pet view page. This page will display the chosen breed after the quiz.
 * Alex to build view for pet display.
 * Pradeep to figure out backend and database connection
+* Ali worked on questions for the questionnaire and profile format
