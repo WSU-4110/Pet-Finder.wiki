@@ -4,6 +4,8 @@ Attended by
 
 Collin
 Alex
+Pradeep
+Ali
 
 Notes
 
